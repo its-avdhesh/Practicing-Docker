@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Avdhesh Bhadoriya",
+    "role": "Associate Software Trainee",
+    "department": "Engineering",
+    "skills": ["AWS", "Linux", "Git", "Node.js"],
+    "experienceYears": 1,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Riya Sharma",
+    "role": "Frontend Developer",
+    "department": "Product",
+    "skills": ["React", "TypeScript", "Tailwind CSS"],
+    "experienceYears": 2,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "name": "Karan Mehta",
+    "role": "DevOps Engineer",
+    "department": "Infrastructure",
+    "skills": ["Docker", "Kubernetes", "Terraform"],
+    "experienceYears": 4,
+    "isActive": false
+  },
+  {
+    "id": 4,
+    "name": "Sneha Patel",
+    "role": "Backend Developer",
+    "department": "Platform",
+    "skills": ["Java", "Spring Boot", "PostgreSQL"],
+    "experienceYears": 3,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Arjun Verma",
+    "role": "QA Engineer",
+    "department": "Testing",
+    "skills": ["Selenium", "Cypress", "API Testing"],
+    "experienceYears": 2,
+    "isActive": true
+  }
+]
